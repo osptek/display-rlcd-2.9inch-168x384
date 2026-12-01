@@ -6,5 +6,5 @@ resolution: 168x384
 interface: [spi]
 driver: ST7305
 touch: null
-outline: 31.1 x 70.95 x 0.8 mm
-active_area: 29.1 x 66.85 mm
+outline: null
+active_area: 29.10 x 66.85 mm

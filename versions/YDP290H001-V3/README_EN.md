@@ -46,7 +46,6 @@
 | Datasheet | [`ST7305_V1.2.pdf`](./datasheets/ST7305_V1.2.pdf) |
 | Datasheet | [`ST_7305_V0_2_d0b99d9cdb.pdf`](./datasheets/ST_7305_V0_2_d0b99d9cdb.pdf) |
 | Datasheet | [`YDP290H001-V3.pdf`](./datasheets/YDP290H001-V3.pdf) |
-| Datasheet | [`YDP_290_H001_V3_1dcc5ea9e3.pdf`](./datasheets/YDP_290_H001_V3_1dcc5ea9e3.pdf) |
 | CAD file | [`YDP290H001-V3.dwg`](./cad/YDP290H001-V3.dwg) |
 | Adapter materials | [`2.9寸全反转接板-24pin.pdf`](./adapter/2.9%E5%AF%B8%E5%85%A8%E5%8F%8D%E8%BD%AC%E6%8E%A5%E6%9D%BF-24pin.pdf) |
 | Adapter materials | [`SCH_2.9寸全反转接板_DEMO.pdf`](./adapter/SCH_2.9%E5%AF%B8%E5%85%A8%E5%8F%8D%E8%BD%AC%E6%8E%A5%E6%9D%BF_DEMO.pdf) |

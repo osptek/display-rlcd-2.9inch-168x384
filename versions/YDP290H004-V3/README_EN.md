@@ -30,8 +30,8 @@
 | Size | 2.9 inch |
 | Type | RLCD |
 | Resolution | 168×384 |
-| Outline | 31.1 x 70.95 x 0.8 mm |
-| Active area | 29.1 x 66.85 mm |
+| Outline | — |
+| Active area | 29.10 x 66.85 mm |
 | Interface | SPI |
 | Driver IC | ST7305 |
 | Touch IC | — |
@@ -46,7 +46,6 @@
 | Datasheet | [`ST7305_V1.2.pdf`](./datasheets/ST7305_V1.2.pdf) |
 | Datasheet | [`ST_7305_V0_2_d0b99d9cdb.pdf`](./datasheets/ST_7305_V0_2_d0b99d9cdb.pdf) |
 | Datasheet | [`YDP290H004-V3.pdf`](./datasheets/YDP290H004-V3.pdf) |
-| Datasheet | [`YDP_290_H004_V3_e8d57c8d9d.pdf`](./datasheets/YDP_290_H004_V3_e8d57c8d9d.pdf) |
 | CAD file | [`YDP290H004-V3.dwg`](./cad/YDP290H004-V3.dwg) |
 | Adapter materials | [`SCH_2.9&4.2TP二合一转接板.pdf`](./adapter/SCH_2.9%264.2TP%E4%BA%8C%E5%90%88%E4%B8%80%E8%BD%AC%E6%8E%A5%E6%9D%BF.pdf) |
 | Adapter materials | [`SCH_2.9寸全反转接板_DEMO.pdf`](./adapter/SCH_2.9%E5%AF%B8%E5%85%A8%E5%8F%8D%E8%BD%AC%E6%8E%A5%E6%9D%BF_DEMO.pdf) |
